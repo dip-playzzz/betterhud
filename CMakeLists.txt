@@ -5,4 +5,4 @@ FetchContent_Declare(preloader_android GIT_REPOSITORY https://github.com/LiteLDe
 FetchContent_MakeAvailable(preloader_android)
 add_library(betterhud SHARED touch.cpp)
 target_compile_features(betterhud PRIVATE cxx_std_20)
-target_link_libraries(betterhud PRIVATE preloader)
+target_link_libraries(betterhud PRIVATE preloader log)
