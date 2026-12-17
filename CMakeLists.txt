@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.22)
+project(betterhud LANGUAGES CXX)
+include(FetchContent)
+FetchContent_Declare(preloader_android GIT_REPOSITORY https://github.com/LiteLDev/preloader-android.git GIT_TAG 0.2.2 GIT_SHALLOW TRUE)
+FetchContent_MakeAvailable(preloader_android)
+add_library(betterhud SHARED touch.cpp)
+target_compile_features(betterhud PRIVATE cxx_std_20)
+target_link_libraries(betterhud PRIVATE preloader)

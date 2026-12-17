@@ -1,0 +1,4 @@
+/build/
+/*.mcmod
+/*.levipack
+/__pycache__/
